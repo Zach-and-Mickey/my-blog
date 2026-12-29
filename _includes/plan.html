@@ -54,7 +54,7 @@
 [5,1],[5,1],[7,1],[5,1],[6,1]];
 
 // Count weekdays from Jan 1 through today
-function planDay(today, start = new Date(2026, 0, 1)) {
+function planDay(today, start = new Date(2027, 0, 1)) {
   const dow = today.getDay();
   if (dow === 0 || dow === 6) return null;   // weekend
 
